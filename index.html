@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FC26 Player Tracker Ultimate</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://unpkg.com/@popperjs/core@2"></script>
+<script src="https://unpkg.com/tippy.js@6"></script>
+<link rel="stylesheet" href="https://unpkg.com/tippy.js@6/animations/scale.css"/>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+
+<div class="container mx-auto p-6">
+  <h1 class="text-4xl font-bold mb-6 text-center text-yellow-400 drop-shadow-lg">
+    FC26 Player Tracker Ultimate
+  </h1>
+
+  <div class="flex mb-4">
+    <input id="searchInput" type="text" placeholder="Search Player..."
+           class="p-2 rounded text-black flex-grow mr-2">
+    <button id="refreshBtn" class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded shadow-lg">
+      Refresh
+    </button>
+  </div>
+
+  <table class="table-auto w-full border-collapse border border-gray-700 mb-6 text-center">
+    <thead>
+      <tr class="bg-gray-800">
+        <th class="border border-gray-600 px-4 py-2">Player</th>
+        <th class="border border-gray-600 px-4 py-2">Price</th>
+        <th class="border border-gray-600 px-4 py-2">Stamina</th>
+        <th class="border border-gray-600 px-4 py-2">Progress</th>
+      </tr>
+    </thead>
+    <tbody id="playerTable"></tbody>
+  </table>
+
+  <canvas id="playerChart" height="200"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
